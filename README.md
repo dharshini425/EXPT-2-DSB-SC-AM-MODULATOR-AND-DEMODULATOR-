@@ -35,6 +35,9 @@ after demodulation.
  Open SCILAB in System 
  Type your code in New Editor 
  Save the file 
+ Execute the code 
+ If any Error, correct it in code and execute again 
+ Verify the generated waveform using Tabulation and Model Waveform 
 # TABULATION
 
 
@@ -44,6 +47,4 @@ after demodulation.
 # MODEL GRAPH
 
 # RESULT
- Execute the code 
- If any Error, correct it in code and execute again 
- Verify the generated waveform using Tabulation and Model Waveform 
+
