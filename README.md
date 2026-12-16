@@ -1,5 +1,4 @@
 # EXPT-2-DSB-SC-AM-MODULATOR-AND-DEMODULATOR-
-Simulation of DSB-SC AM modulator and demodulator using SCILAB. This experiment demonstrates the generation of a Double Sideband Suppressed Carrier signal and recovery of the original message signal using coherent detection. Includes signal generation, modulation, demodulation and waveform analysis.
 # AIM: 
 DSB-SC-AM MODULATOR AND DEMODULATOR 
 To write a program to perform DSBSC modulation and demodulation using 
@@ -39,12 +38,16 @@ after demodulation.
  If any Error, correct it in code and execute again 
  Verify the generated waveform using Tabulation and Model Waveform 
 # TABULATION
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/af1f3ff2-7c80-4bf3-92a4-da87308ee352" />
 
 
 # CALCULATION
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/443476f4-948d-48fb-8012-18c8edfdea93" />
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/3e51ec0d-e374-4653-b584-dcfb807a5973" />
 
 
 # MODEL GRAPH
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/21ecfc8e-3fed-43fe-82c3-0fed1c11d5bf" />
 
 # RESULT
-
+thus the Simulation of DSB-SC AM modulator and demodulator using SCILAB. This experiment demonstrates the generation of a Double Sideband Suppressed Carrier signal and recovery of the original message signal using coherent detection. Includes signal generation, modulation, demodulation and waveform analysis.
